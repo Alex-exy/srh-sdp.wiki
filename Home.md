@@ -1,5 +1,3 @@
-## Welcome to the srh-sdp wiki!
-
 ## Task
 
 Library Management System
